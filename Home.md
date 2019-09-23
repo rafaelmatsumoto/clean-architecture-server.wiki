@@ -1,0 +1,13 @@
+# Arquitetura Limpa - Zend Expressive
+
+## Framework utilizado no projeto:
+
+- Zend Expressive:
+
+> [Zend Expressive Skeleton](https://github.com/zendframework/zend-expressive-skeleton)
+
+## Testes: 
+
+- PHP Unit:
+
+> https://phpunit.readthedocs.io/en/8.3/

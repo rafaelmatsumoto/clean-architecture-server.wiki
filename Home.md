@@ -11,3 +11,9 @@
 - PHP Unit:
 
 > https://phpunit.readthedocs.io/en/8.3/
+
+## Repositórios de exemplo:
+
+> https://github.com/eminetto/clean-architecture-php
+
+> https://github.com/mrkrstphr/cleanphp-example

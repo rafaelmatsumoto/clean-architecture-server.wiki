@@ -12,7 +12,7 @@
 
 > https://phpunit.readthedocs.io/en/8.3/
 
-## Repositórios de exemplo:
+## Repositórios utilizados de base:
 
 > https://github.com/eminetto/clean-architecture-php
 

@@ -19,3 +19,7 @@
 > https://github.com/mrkrstphr/cleanphp-example
 
 > https://github.com/restaurante-popular-catolicasc/api
+
+## Design Patterns (PHP):
+
+> https://phptherightway.com/pages/Design-Patterns.html
